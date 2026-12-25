@@ -1,0 +1,30 @@
+[
+    {
+        "no_anggota": "A001",
+        "nama": "Siti Aminah",
+        "alamat": "Malang",
+        "no_hp": "0812xxxx",
+        "tanggal_bergabung": "2026-01-15"
+    },
+    {
+        "no_anggota": "A002",
+        "nama": "Budi Santoso",
+        "alamat": "Batu",
+        "no_hp": "0813xxxx",
+        "tanggal_bergabung": "2026-02-03"
+    },
+    {
+        "no_anggota": "A003",
+        "nama": "Rina Wulandari",
+        "alamat": "Malang",
+        "no_hp": "0814xxxx",
+        "tanggal_bergabung": "2026-02-20"
+    },
+    {
+        "no_anggota": "A004",
+        "nama": "Andi Pratama",
+        "alamat": "Kepanjen",
+        "no_hp": "0815xxxx",
+        "tanggal_bergabung": "2026-03-05"
+    }
+]

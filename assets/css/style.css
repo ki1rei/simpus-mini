@@ -1,0 +1,466 @@
+/* ===== Reset & Base ===== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #3F473C;
+    background-color: #F6F3EB;
+    line-height: 1.5;
+}
+
+a {
+    color: #314C3B;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* ===== Header & Navbar ===== */
+
+header {
+    background-color: #314C3B;
+    color: #FFFEFA;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 1.4rem;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.25rem;
+}
+
+header nav a {
+    color: #FFFEFA;
+    font-weight: 500;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* ===== Main Layout ===== */
+
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+section {
+    background-color: #FFFEFA;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    margin-bottom: 1rem;
+    color: #26382B;
+}
+
+
+/* ===== Kartu Statistik ===== */
+
+main section:nth-of-type(2) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+main section:nth-of-type(2) h2 {
+    grid-column: 1 / -1;
+}
+
+main section:nth-of-type(2) article {
+    background-color: #EAEDE1;
+    border-radius: 8px;
+    padding: 1.25rem;
+    text-align: center;
+}
+
+main section:nth-of-type(2) article h3 {
+    font-size: 0.95rem;
+    color: #314C3B;
+    margin-bottom: 0.5rem;
+}
+
+main section:nth-of-type(2) article p {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #526B43;
+}
+
+
+/* ===== Tabel ===== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 0.65rem 0.75rem;
+    border-bottom: 1px solid #E3DDCE;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+thead {
+    background-color: #314C3B;
+    color: #FFFEFA;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F7F5EF;
+}
+
+tbody tr:hover {
+    background-color: #EAEDE1;
+}
+
+
+/* ===== Tombol Tabel ===== */
+
+td button,
+td a.btn-edit {
+    display: inline-block;
+    width: auto;
+    padding: 0.35rem 0.7rem;
+    margin-right: 0.35rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+td a.btn-edit {
+    background-color: #A67C52;
+    color: #FFFFFF;
+}
+
+td button:first-of-type {
+    background-color: #A67C52;
+    color: #FFFFFF;
+}
+
+td button:last-of-type {
+    background-color: #B45345;
+    color: #FFFFFF;
+}
+
+td button:hover {
+    opacity: 0.9;
+}
+
+
+/* ===== Form ===== */
+
+form p {
+    margin-bottom: 1rem;
+}
+
+form label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+    color: #314C3B;
+}
+
+form input,
+form select {
+    width: 100%;
+    max-width: 400px;
+    padding: 0.55rem 0.7rem;
+    border: 1px solid #D5D2C4;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+form input:focus,
+form select:focus {
+    outline: none;
+    border-color: #526B43;
+}
+
+
+/* ===== Tombol Submit ===== */
+
+form button[type="submit"] {
+    background-color: #314C3B;
+    color: #FFFEFA;
+    border: none;
+    padding: 0.6rem 1.5rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+form button[type="submit"]:hover {
+    background-color: #26382B;
+}
+
+
+/* ===== Footer ===== */
+
+footer {
+    text-align: center;
+    padding: 1.25rem;
+    color: #827660;
+    font-size: 0.9rem;
+}
+
+/* ===== Pagination ===== */
+.pagination {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.pagination a {
+    padding: 0.4rem 0.75rem;
+    border: 1px solid #D5D2C4;
+    border-radius: 4px;
+    color: #314C3B;
+}
+
+.pagination a.active {
+    background-color: #314C3B;
+    color: #FFFEFA;
+    border-color: #314C3B;
+}
+
+
+/* ===== Form Pencarian Sejajar dengan Tombol "Cari" ===== */
+.search-box form {
+    display: flex;
+    gap: 0.5rem;
+    align-items: flex-end;
+}
+
+.search-box button {
+    padding: 0.55rem 1.2rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #314C3B;
+    color: #FFFEFA;
+    cursor: pointer;
+}
+
+/* ===== Tabel Responsif ===== */
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+
+/* ===== Hamburger Menu ===== */
+
+.nav-toggle-label {
+    display: none;
+    font-size: 1.6rem;
+    color: #FFFEFA;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* ===== Flash Message ===== */
+.flash {
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.flash-success {
+    background-color: #DDEAD9;
+    color: #365C36;
+}
+
+.flash-error {
+    background-color: #F4DDDA;
+    color: #913F35;
+}
+
+
+/* ===== Pesan Error Validasi ===== */
+
+.error {
+    display: block;
+    color: #B45345;
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+}
+
+
+/* ===== Kolom Pencarian ===== */
+
+.search-box {
+    margin-bottom: 1rem;
+}
+
+.search-box label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+}
+
+.search-box input {
+    width: 100%;
+    max-width: 320px;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #D5D2C4;
+    border-radius: 4px;
+}
+
+
+/* ===== Responsive Breakpoints ===== */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    main section:nth-of-type(2) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    header {
+        position: relative;
+    }
+
+    .nav-toggle-label {
+        display: block;
+    }
+
+    header nav {
+        width: 100%;
+        order: 3;
+        margin-top: 1rem;
+
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease, opacity 0.2s ease;
+    }
+
+    header nav.nav-open {
+        max-height: 300px;
+        opacity: 1;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    main section:nth-of-type(2) {
+        grid-template-columns: 1fr;
+    }
+
+    form input,
+    form select {
+        max-width: 100%;
+    }
+
+    td button {
+        margin-bottom: 0.35rem;
+    }
+}
+
+/* ===== Kolom Aksi ===== */
+th:last-child,
+td:last-child {
+    width: 150px;
+    overflow: visible;
+    white-space: nowrap;
+}
+
+/* ===== Tombol Hapus ===== */
+td form.form-hapus button[type="submit"] {
+    background-color: #B45345;
+    color: #FFFFFF;
+    padding: 0.35rem 0.7rem;
+    margin-right: 0.35rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    width: auto;
+    white-space: nowrap;
+}
+
+td form.form-hapus button[type="submit"]:hover {
+    opacity: 0.9;
+}
+
+.search-box .btn-reset {
+    padding: 0.55rem 1.2rem;
+    border: 1px solid #D5D2C4;
+    border-radius: 4px;
+    color: #314C3B;
+    background-color: #FFFEFA;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 1rem;
+    align-self: flex-end;
+}
+
+.search-box .btn-reset:hover {
+    background-color: #EAEDE1;
+    text-decoration: none;
+}
+
+.auth-status {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #FFFEFA;
+}
+
+.auth-status a {
+    color: #FFFEFA;
+    text-decoration: underline;
+}
+
+.remember-me {
+    margin: 10px 0;
+}
+
+.remember-me label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.remember-me input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
